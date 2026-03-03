@@ -1,0 +1,235 @@
+body{
+  margin:0;
+  font-family:Arial, Helvetica, sans-serif;
+  background:linear-gradient(135deg,#ff512f,#dd2476);
+  height:100vh;
+}
+
+/* MAIN BUTTON */
+.main-btn{
+  padding:12px 25px;
+  border:none;
+  border-radius:25px;
+  background: #fff;
+  color:#ff512f;
+  font-size:16px;
+  cursor:pointer;
+}
+
+/* MODAL BACKGROUND */
+.modal{
+  display:none;
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  background:rgba(0,0,0,0.6);
+  justify-content:center;
+  align-items:center;
+}
+
+/* MODAL BOX */
+.modal-box{
+  background:#fff;
+  padding:30px;
+  width:320px;
+  border-radius:20px;
+  text-align:center;
+  animation:zoom .4s ease;
+}
+
+.modal-box img{
+  width:100%;
+  border-radius:10px;
+  margin-bottom:15px;
+}
+
+@keyframes zoom{
+  from{transform:scale(0)}
+  to{transform:scale(1)}
+}
+
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-family:Arial, sans-serif;
+    background: url(Starry_sky.mp4);
+    
+    
+}
+
+/* FORM BOX */
+.form-box{
+    width:350px;
+    padding:30px;
+    border-radius:15px;
+    background:rgba(255,255,255,0.15);
+    backdrop-filter: blur(15px);
+    box-shadow:0 0 25px rgba(0,0,0,0.3);
+    text-align:center;
+    background: url(Starry_sky.mp4);
+}
+
+/* INPUT */
+.form-box input{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border:none;
+    border-radius:8px;
+}
+
+/* BUTTON */
+.form-box button{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:8px;
+    background:#ff512f;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+}
+body{
+  margin:0;
+  font-family: Arial, sans-serif;
+  background:url(Starry_sky.mp4);
+}
+
+.main-container{
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+
+  background: linear-gradient(135deg,#ff512f,#dd2476);
+}
+
+/* MODAL BOX */
+.register-box{
+  background:white;
+  padding:40px;
+  border-radius:15px;
+  width:320px;
+  text-align:center;
+
+  box-shadow:0 0 25px rgba(0,0,0,0.3);
+  animation: zoomIn 0.6s ease;
+}
+
+.register-box input{
+  width:100%;
+  padding:10px;
+  margin:10px 0;
+  border-radius:8px;
+  border:1px solid #ccc;
+}
+
+.register-box button{
+  width:100%;
+  padding:12px;
+  background:#ff512f;
+  color:white;
+  border:none;
+  border-radius:8px;
+  font-size:16px;
+  cursor:pointer;
+}
+
+.register-box button:hover{
+  background:#dd2476;
+}
+
+/* Animation */
+@keyframes zoomIn{
+  from{
+    transform:scale(0.7);
+    opacity:0;
+  }
+  to{
+    transform:scale(1);
+    opacity:1;
+  }
+}
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#f2f2f2;
+}
+
+form{
+    padding:20px;
+    background:white;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+form{
+    width:300px;
+    margin:auto;
+    margin-top:150px;
+    padding:20px;
+    background:white;
+    border-radius:10px;
+    text-align:center;
+}
+input{
+    width:80%;
+    margin:10px 0;
+    padding:10px;
+}
+button{
+    width:100%;
+    padding:10px;
+    background:#ff5e62;
+    border:none;
+    color:whitesmoke;
+    border-radius:5px;
+}
+
+body{
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;   /* horizontal center */
+  align-items: center;       /* vertical center */
+  background: linear-gradient(to right, pink, deeppink);
+  flex: auto;
+}
+
+.center-box{
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(238, 218, 218, 0.2);
+  width: 350px;
+  text-align: center;
+}
+body{
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;   /* left-right center */
+  align-items: center;       /* top-bottom center */
+  background: linear-gradient(to right, #ff9a9e, #fad0c4);
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+.top-img{
+    width:100px;
+    margin-bottom:15px;
+}
+.top-img{
+    width:110px;
+    height:110px;
+    object-fit:cover;
+    border-radius:50%;
+    box-shadow:0 0 10px rgba(0,0,0,0.3);
+    margin-bottom:15px;
+}

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>About Us</title>
+
+    <style>
+        body{
+            margin:0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right,#ff9a9e,#fad0c4);
+            height:100vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            background-image:url(about..jpg);
+            background-position:fixed;
+            background-size:cover;
+
+        }
+
+        .box{
+            background:white;
+            padding:40px;
+            width:70%;
+            max-width:700px;
+            border-radius:15px;
+            text-align:center;
+            box-shadow:0 0 20px rgba(0,0,0,0.2);
+        }
+
+        h2{
+            color:#ff4b5c;
+        }
+
+        p{
+            font-size:16px;
+            line-height:1.6;
+        }
+
+        button{
+            margin-top:25px;
+            padding:12px 35px;
+            border:none;
+            background:#ff4b5c;
+            color:white;
+            font-size:16px;
+            border-radius:8px;
+            cursor:pointer;
+        }
+
+        button:hover{
+            background:#e84351;
+        }
+        .top-img{
+             position: relative;
+             height:200px;
+             width:200px;     
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="box">
+
+    <h2>About Us</h2>
+
+    <p><b>This is our e-learning platform. Learn anytime anywhere.</b></p>
+
+    <p>
+    This Web Based E-Learning Platform is designed to provide a smart and flexible learning
+    environment for students and learners. Users can access courses anytime and anywhere through the internet.
+    </p>
+
+    <p>
+    Our platform offers video lessons, study materials, online tests, progress tracking and
+    interactive learning methods to improve knowledge and skills in an effective way.
+    </p>
+
+    <p>
+    The main goal of this system is to make education simple, accessible and affordable for everyone.
+    </p>
+
+    <button onclick="goHome()">Confirm</button>
+
+</div>
+
+<script>
+function goHome(){
+    window.location.href="home.php";
+}
+</script>
+
+</body>
+</html>
